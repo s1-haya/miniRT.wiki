@@ -24,6 +24,8 @@ top_downは実装しやすいが、ベストプラクティスではない
 bottom_upはtop_downと逆
 さらにパフォーマンスを上げるためにワイドツリーや表面領域ヒューリスティック、並列処理などがある。
 
+> AABBs are much simpler to test for intersection than OBBs, but have the disadvantage that when the model is rotated they cannot be simply rotated with it, but need to be recomputed.
+
 
 
 > - The nodes contained in any given sub-tree should be near each other. The lower down the tree, the nearer the nodes should be to each other. 
