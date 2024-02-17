@@ -34,7 +34,7 @@ C -50.0,0,20 0.0,0.0,1.0 70
 ```
 ---
 #### Light:
-- identifier: L char　＊型
+- identifier: L charのポインタ型
 - 光源の座標（x, y, z）: t_vector(double x, double y, double z)
 - 点光源の適用範囲 [0.0,1.0]: double型
 - RGBの色の範囲 [0-255]: unsigned char型
@@ -44,7 +44,7 @@ L -40.0,50.0,0.0 0.6 10,0,255
 ```
 ---
 #### Sphere:
-- identifier: sp　char　＊型
+- identifier: sp　charのポインタ型
 - 球の原点(x, y, z): t_vector(double x, double y, double z)
 - 直径: 12.6　double型
 - RGBの範囲: unsigned char型
@@ -53,7 +53,7 @@ sp 0.0,0.0,20.6 12.6 10,0,255
 ```
 ---
 #### Plane:
-- identifier: pl　char *型
+- identifier: pl　charのポインタ型
 - 平面の任意の点座標: t_vector(double x, double y, double z)
 - 各正規化方位ベクトルの範囲: t_vector(double x, double y, double z)
 - R,G,Bの範囲 [0-255]: unsigned char型
@@ -62,7 +62,7 @@ pl 0.0,0.0,-10.0 0.0,1.0,0.0 0,0,225
 ```
 ---
 #### Cylinder:
-- identifier: cy char *型
+- identifier: cy charのポインタ型
 - 円柱の原点: t_vector(double x, double y, double z)
 - 各正規化方位ベクトルの範囲[-1.0,1.0]: t_vector(double x, double y, double z)
 - 直径: 14.2　double型
