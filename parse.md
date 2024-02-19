@@ -4,11 +4,11 @@
 3. miniRT用の構造体を作成する（入力 t_hashmap, 出力 t_scene *）
 
 ```
-typedef struct s_hashmap {
-     char             *key;
+typedef struct s_minirt_list {
+     char             *identifer;
      char             **value;
      struct s_hashmap next;
-}    t_hashmap;
+}    t_minirt_list;
 ```
 
 ## 1. ftファイルを一行ずつ読み取り、t_hashmapに格納する（入力 ftファイル, 出力 t_hashmap *）
