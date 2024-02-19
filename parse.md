@@ -7,7 +7,7 @@
 typedef struct s_minirt_list {
      char             *identifer;
      char             **value;
-     struct s_hashmap next;
+     struct s_minirt_list next;
 }    t_minirt_list;
 ```
 
