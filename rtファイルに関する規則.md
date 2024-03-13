@@ -40,7 +40,7 @@ L -40.0,50.0,0.0 0.6 10,0,255
 #### Sphere:
 - identifier: sp　charのポインタ型
 - 球の原点(x, y, z): t_vector(double x, double y, double z)
-- 直径: 12.6　double型
+- 直径 [1-INT_MAX]: 12.6　double型
 - RGBの範囲: unsigned char型
 ```
 sp 0.0,0.0,20.6 12.6 10,0,255
@@ -59,8 +59,8 @@ pl 0.0,0.0,-10.0 0.0,1.0,0.0 0,0,225
 - identifier: cy charのポインタ型
 - 円柱の原点: t_vector(double x, double y, double z)
 - 各正規化方位ベクトルの範囲[-1.0,1.0]: t_vector(double x, double y, double z)
-- 直径: 14.2　double型
-- 高さ: 21.42　double型
+- 直径　[1-INT_MAX]: 14.2　double型
+- 高さ [1-INT_MAX]: 21.42　double型
 - R,G,B範囲 [0,255]: unsigned char型
 ```
 cy 50.0,0.0,20.6 0.0,0.0,1.0 14.2 21.42 10,0,255
